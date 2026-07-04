@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#14532d">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="/styles.css">
+    <title>政策爬虫控制台</title>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>政策爬虫控制台</h1>
+          <p id="statusText">待机</p>
+        </div>
+        <button id="installButton" class="ghost" hidden>安装</button>
+      </header>
+
+      <section class="toolbar" aria-label="运行控制">
+        <label class="field">
+          <span>基准日期</span>
+          <input id="asOfInput" type="date">
+        </label>
+        <button id="runButton" class="primary">运行日报</button>
+        <button id="refreshButton" class="ghost">刷新</button>
+      </section>
+
+      <section class="llm-panel" aria-label="智能筛选">
+        <label class="field api-detect-field">
+          <span>自动识别 API</span>
+          <input id="llmApiDetectInput" type="text" autocomplete="off" placeholder="粘贴 API 地址、模型名或 Key 前缀">
+        </label>
+        <div class="api-detect-result" aria-live="polite">
+          <span>识别结果</span>
+          <strong id="llmApiDetectResult">等待输入</strong>
+        </div>
+        <label class="field">
+          <span>服务商</span>
+          <select id="llmProviderSelect">
+            <option value="deepseek" selected>DeepSeek 官方</option>
+            <option value="openai">OpenAI 官方</option>
+            <option value="qwen">通义千问 / DashScope</option>
+            <option value="zhipu">智谱 AI</option>
+            <option value="moonshot">Moonshot / Kimi</option>
+            <option value="volcengine">火山方舟</option>
+            <option value="siliconflow">SiliconFlow</option>
+            <option value="openrouter">OpenRouter</option>
+            <option value="openai-compatible">OpenAI 兼容接口</option>
+            <option value="custom">自定义</option>
+          </select>
+        </label>
+        <label class="field secret-field">
+          <span>大模型 API Key</span>
+          <input id="llmApiKeyInput" type="password" autocomplete="off" placeholder="DeepSeek API Key（sk-...）">
+        </label>
+        <label class="field">
+          <span>API Base URL</span>
+          <select id="llmApiBaseSelect">
+            <option value="https://api.deepseek.com" selected>https://api.deepseek.com</option>
+            <option value="custom">自定义地址</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>模型</span>
+          <select id="llmModelSelect">
+            <option value="deepseek-v4-pro" selected>deepseek-v4-pro</option>
+            <option value="deepseek-v4-flash">deepseek-v4-flash</option>
+            <option value="custom">自定义模型</option>
+          </select>
+        </label>
+        <label class="field custom-field" id="customApiBaseField" hidden>
+          <span>自定义 API 地址</span>
+          <input id="llmApiBaseCustomInput" type="url" placeholder="https://你的接口地址/v1">
+        </label>
+        <label class="field custom-field" id="customModelField" hidden>
+          <span>自定义模型</span>
+          <input id="llmModelCustomInput" type="text" placeholder="模型名称">
+        </label>
+        <button id="generateBriefButton" class="primary">智能筛选并生成日报</button>
+      </section>
+
+      <section class="status-grid" aria-label="运行状态">
+        <div class="metric">
+          <span>状态</span>
+          <strong id="jobStatus">idle</strong>
+        </div>
+        <div class="metric">
+          <span>任务</span>
+          <strong id="jobKind">-</strong>
+        </div>
+        <div class="metric">
+          <span>日期</span>
+          <strong id="jobDate">-</strong>
+        </div>
+        <div class="metric">
+          <span>退出码</span>
+          <strong id="returnCode">-</strong>
+        </div>
+      </section>
+
+      <section class="monitor-grid" aria-label="实时监控">
+        <div class="metric">
+          <span>原始政策</span>
+          <strong id="rawPolicyCount">0</strong>
+        </div>
+        <div class="metric">
+          <span>筛选政策</span>
+          <strong id="filteredPolicyCount">0</strong>
+        </div>
+        <div class="metric">
+          <span>行业热点</span>
+          <strong id="externalRecordCount">0</strong>
+        </div>
+        <div class="metric">
+          <span>案例信息</span>
+          <strong id="caseRecordCount">0</strong>
+        </div>
+        <div class="metric">
+          <span>失败记录</span>
+          <strong id="failureCount">0</strong>
+        </div>
+      </section>
+
+      <section class="detail-band" aria-label="运行进度">
+        <div class="pane progress-pane">
+          <div class="pane-head">
+            <h2>运行进度</h2>
+            <span id="dataFreshness">暂无数据</span>
+          </div>
+          <div class="progress-meter" aria-label="爬取进度">
+            <div class="progress-meter-top">
+              <strong id="progressPercent">0%</strong>
+              <span id="remainingTime">剩余时间：-</span>
+              <span id="elapsedTime">已运行：-</span>
+            </div>
+            <div class="progress-track">
+              <div id="progressBar" class="progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+          <div class="output-path">
+            <span>输出目录</span>
+            <strong id="currentOutputDir">-</strong>
+          </div>
+          <div id="progressBox" class="progress-list"></div>
+        </div>
+      </section>
+
+      <section class="data-panel" aria-label="已抓取数据">
+        <div class="pane-head">
+          <h2>已抓取数据与政策信息</h2>
+          <div id="dataTabs" class="data-tabs" role="tablist"></div>
+        </div>
+        <div class="data-tools">
+          <label class="field data-search-field">
+            <span>搜索已抓取新闻</span>
+            <input id="dataSearchInput" type="search" autocomplete="off" placeholder="输入关键词">
+          </label>
+          <div class="pagination">
+            <button id="prevPageButton" type="button">上一页</button>
+            <div id="pageButtons" class="page-buttons" aria-label="页码"></div>
+            <button id="nextPageButton" type="button">下一页</button>
+          </div>
+          <span id="paginationInfo" class="pagination-info">-</span>
+        </div>
+        <div id="itemsBox" class="items-list"></div>
+      </section>
+
+      <section class="content">
+        <div class="pane">
+          <div class="pane-head">
+            <h2>运行日志</h2>
+            <span id="lastUpdated">-</span>
+          </div>
+          <pre id="logBox"></pre>
+        </div>
+
+        <div class="pane">
+          <div class="pane-head">
+            <h2>输出文件</h2>
+            <span id="fileCount">0</span>
+          </div>
+          <div id="filesBox" class="files"></div>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

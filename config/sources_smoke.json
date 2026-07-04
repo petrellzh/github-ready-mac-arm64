@@ -1,0 +1,14 @@
+[
+  {
+    "id": "bj_kw",
+    "name": "北京市科委、中关村管委会",
+    "level": "北京",
+    "base_url": "https://kw.beijing.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://kw.beijing.gov.cn/",
+      "https://kw.beijing.gov.cn/col/col736/index.html",
+      "https://kw.beijing.gov.cn/col/col737/index.html"
+    ]
+  }
+]

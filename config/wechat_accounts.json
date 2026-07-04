@@ -1,0 +1,128 @@
+[
+  {
+    "name": "云头条",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["算力", "服务器", "人工智能", "大模型", "芯片"]
+  },
+  {
+    "name": "北京国际科技创新中心",
+    "scope": "case_repost",
+    "priority": "trusted_repost_mp",
+    "enabled": true,
+    "keywords": ["套取科研经费", "违规使用科研经费", "科研经费", "经费管理", "处理决定"]
+  },
+  {
+    "name": "创新创业中关村",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["创新", "人工智能", "算力", "中关村"]
+  },
+  {
+    "name": "北京海淀",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["海淀", "科技创新", "人工智能", "产业"]
+  },
+  {
+    "name": "北京经信",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["经信", "工业", "信息化", "算力", "芯片"]
+  },
+  {
+    "name": "财政资金申请",
+    "scope": "case_repost",
+    "priority": "trusted_repost_mp",
+    "enabled": true,
+    "keywords": ["科研经费", "财政资金", "资金使用", "追回", "问责"]
+  },
+  {
+    "name": "精准汇",
+    "scope": "case_repost",
+    "priority": "trusted_repost_mp",
+    "enabled": true,
+    "keywords": ["科研经费", "处理决定", "问责", "套取科研经费", "违规使用科研经费"]
+  },
+  {
+    "name": "工信头条",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["工信", "人工智能", "服务器", "芯片", "工业互联网"]
+  },
+  {
+    "name": "工信微报",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["工信", "算力", "芯片", "通信", "云计算"]
+  },
+  {
+    "name": "架构师技术联盟",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["架构", "服务器", "云计算", "存储", "人工智能"]
+  },
+  {
+    "name": "甲子光年",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["人工智能", "大模型", "芯片", "算力", "服务器"]
+  },
+  {
+    "name": "新智元",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["人工智能", "大模型", "芯片", "服务器", "科研"]
+  },
+  {
+    "name": "锐动元",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["人工智能", "产业", "科技", "芯片"]
+  },
+  {
+    "name": "锐科技",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["科技", "服务器", "芯片", "算力", "人工智能"]
+  },
+  {
+    "name": "山东科技",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["山东", "科技", "人工智能", "创新", "产业"]
+  },
+  {
+    "name": "山东工信",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["山东", "工信", "芯片", "工业", "信息化"]
+  },
+  {
+    "name": "山东电子信息综合服务平台",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["山东", "电子信息", "人工智能", "集成电路", "产业"]
+  },
+  {
+    "name": "创享山东",
+    "scope": "industry_hotspot",
+    "priority": "official_mp",
+    "enabled": true,
+    "keywords": ["山东", "创新", "创业", "人工智能", "产业"]
+  }
+]

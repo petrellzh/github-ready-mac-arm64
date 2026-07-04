@@ -1,0 +1,686 @@
+[
+  {
+    "id": "most",
+    "name": "科技部",
+    "level": "国家",
+    "base_url": "https://www.most.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.most.gov.cn/mostinfo/",
+      "https://www.most.gov.cn/tztg/",
+      "https://www.most.gov.cn/xxgk/xinxifenlei/zjgx/",
+      "https://www.most.gov.cn/mostinfo/xinxifenlei/fgzc/",
+      "https://www.most.gov.cn/mostinfo/xinxifenlei/fgzc/gfxwj/",
+      "https://service.most.gov.cn/"
+    ]
+  },
+  {
+    "id": "ndrc",
+    "name": "国家发展改革委",
+    "level": "国家",
+    "base_url": "https://www.ndrc.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.ndrc.gov.cn/xwdt/tzgg/",
+      "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
+      "https://www.ndrc.gov.cn/zwfwzx/"
+    ]
+  },
+  {
+    "id": "miit",
+    "name": "工业和信息化部",
+    "level": "国家",
+    "base_url": "https://www.miit.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.miit.gov.cn/zwgk/zcwj/wjfb/",
+      "https://www.miit.gov.cn/zwgk/zcwj/zcjd/",
+      "https://www.miit.gov.cn/jgsj/kjs/"
+    ]
+  },
+  {
+    "id": "mof",
+    "name": "财政部",
+    "level": "国家",
+    "base_url": "https://www.mof.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.mof.gov.cn/",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/",
+      "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/"
+    ]
+  },
+  {
+    "id": "nosta",
+    "name": "国家科学技术奖励工作办公室",
+    "level": "国家",
+    "base_url": "https://www.nosta.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.nosta.gov.cn/",
+      "https://www.nosta.gov.cn/pc/zh/yclm/tzgg/"
+    ]
+  },
+  {
+    "id": "bj_kw",
+    "name": "北京市科委、中关村管委会",
+    "level": "北京",
+    "base_url": "https://kw.beijing.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://kw.beijing.gov.cn/zwgk/tzgg/",
+      "https://kw.beijing.gov.cn/zwgk/",
+      "https://kw.beijing.gov.cn/"
+    ]
+  },
+  {
+    "id": "bj_fgw",
+    "name": "北京市发展改革委",
+    "level": "北京",
+    "base_url": "https://fgw.beijing.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://fgw.beijing.gov.cn/",
+      "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/index_72.htm"
+    ]
+  },
+  {
+    "id": "bj_jxj",
+    "name": "北京市经济和信息化局",
+    "level": "北京",
+    "base_url": "https://jxj.beijing.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://jxj.beijing.gov.cn/",
+      "https://jxj.beijing.gov.cn/jxdt/tzgg/",
+      "https://jxj.beijing.gov.cn/zwgk/2024zcwj/"
+    ]
+  },
+  {
+    "id": "bj_rsj",
+    "name": "北京市人力资源和社会保障局",
+    "level": "北京",
+    "base_url": "https://rsj.beijing.gov.cn",
+    "enabled": false,
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://rsj.beijing.gov.cn/",
+      "https://rsj.beijing.gov.cn/xxgk/tzgg/"
+    ]
+  },
+  {
+    "id": "bj_talent",
+    "name": "北京市人才工作局（北京政务专题）",
+    "level": "北京",
+    "base_url": "https://www.beijing.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.beijing.gov.cn/",
+      "https://www.beijing.gov.cn/zhengce/zhengcefagui/"
+    ]
+  },
+  {
+    "id": "zgc_science_city",
+    "name": "中关村科学城",
+    "level": "北京",
+    "base_url": "https://www.zgcsc.gov.cn",
+    "allow_subdomains": true,
+    "enabled": false,
+    "seed_urls": [
+      "https://www.zgcsc.gov.cn/zgcsc/zwgk/tzgg/",
+      "https://www.zgcsc.gov.cn/zgcsc/zwgk/zcjd/"
+    ]
+  },
+  {
+    "id": "bj_czj",
+    "name": "北京市财政局",
+    "level": "北京",
+    "base_url": "https://czj.beijing.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://czj.beijing.gov.cn/",
+      "https://czj.beijing.gov.cn/zwxx/2024zcwj/"
+    ]
+  },
+  {
+    "id": "sd_kjt",
+    "name": "山东省科学技术厅",
+    "level": "山东",
+    "base_url": "https://kjt.shandong.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "http://kjt.shandong.gov.cn/index.html",
+      "http://kjt.shandong.gov.cn/col/col13360/index.html",
+      "https://kjt.shandong.gov.cn/col/col13358/index.html",
+      "http://kjt.shandong.gov.cn/col/col333096/index.html",
+      "http://kjt.shandong.gov.cn/col/col13361/index.html",
+      "http://kjt.shandong.gov.cn/col/col13362/index.html",
+      "http://kjt.shandong.gov.cn/col/col13363/index.html",
+      "http://kjt.shandong.gov.cn/col/col13364/index.html"
+    ]
+  },
+  {
+    "id": "sd_gxt",
+    "name": "山东省工业和信息化厅",
+    "level": "山东",
+    "base_url": "https://gxt.shandong.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://gxt.shandong.gov.cn/",
+      "https://gxt.shandong.gov.cn/col/col15101/index.html",
+      "http://gxt.shandong.gov.cn/col/col15201/index.html",
+      "http://gxt.shandong.gov.cn/col/col15202/index.html",
+      "http://gxt.shandong.gov.cn/col/col15203/index.html"
+    ]
+  },
+  {
+    "id": "sd_fgw",
+    "name": "山东省发展改革委",
+    "level": "山东",
+    "base_url": "https://fgw.shandong.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://fgw.shandong.gov.cn/",
+      "https://fgw.shandong.gov.cn/col/col164754/index.html",
+      "http://fgw.shandong.gov.cn/col/col91082/index.html"
+    ]
+  },
+  {
+    "id": "sd_czt",
+    "name": "山东省财政厅",
+    "level": "山东",
+    "base_url": "http://czt.shandong.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "http://czt.shandong.gov.cn/",
+      "http://czt.shandong.gov.cn/col/col17084/index.html",
+      "http://czt.shandong.gov.cn/col/col17099/index.html"
+    ]
+  },
+  {
+    "id": "jn_kjj",
+    "name": "济南市科学技术局",
+    "level": "山东",
+    "base_url": "http://jnsti.jinan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "http://jnsti.jinan.gov.cn/col/col13061/index.html",
+      "http://jnsti.jinan.gov.cn/col/col11650/index.html",
+      "http://jnsti.jinan.gov.cn/col/col11685/index.html",
+      "http://jnsti.jinan.gov.cn/col/col11686/index.html",
+      "http://jnsti.jinan.gov.cn/col/col22885/index.html"
+    ]
+  },
+  {
+    "id": "jn_jxj",
+    "name": "济南市工业和信息化局",
+    "level": "山东",
+    "base_url": "http://jnjxw.jinan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "http://jnjxw.jinan.gov.cn/col/col12910/index.html",
+      "http://jnjxw.jinan.gov.cn/col/col24793/index.html?jh=263&number=A06"
+    ]
+  },
+  {
+    "id": "jn_fgw",
+    "name": "济南市发展改革委",
+    "level": "山东",
+    "base_url": "http://jndpc.jinan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "http://jndpc.jinan.gov.cn/",
+      "http://jndpc.jinan.gov.cn/col/col37977/index.html",
+      "https://jndpc.jinan.gov.cn/col/col2191/index.html"
+    ]
+  },
+  {
+    "id": "jn_czj",
+    "name": "济南市财政局",
+    "level": "山东",
+    "base_url": "http://jncz.jinan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "http://jncz.jinan.gov.cn/",
+      "http://jncz.jinan.gov.cn/col/col26459/index.html"
+    ]
+  },
+  {
+    "id": "jn_hightech",
+    "name": "济南高新区",
+    "level": "山东",
+    "base_url": "https://innovation.jinan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://innovation.jinan.gov.cn/",
+      "https://innovation.jinan.gov.cn/col/col17708/index.html"
+    ]
+  },
+  {
+    "id": "js_kjt",
+    "name": "江苏省科学技术厅",
+    "level": "江苏",
+    "base_url": "https://kxjst.jiangsu.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://kxjst.jiangsu.gov.cn/col/col82568/index.html",
+      "https://kxjst.jiangsu.gov.cn/col/col82569/index.html",
+      "https://kxjst.jiangsu.gov.cn/col/col82543/index.html",
+      "https://kxjst.jiangsu.gov.cn/"
+    ]
+  },
+  {
+    "id": "js_gxt",
+    "name": "江苏省工业和信息化厅",
+    "level": "江苏",
+    "base_url": "https://gxt.jiangsu.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://gxt.jiangsu.gov.cn/",
+      "https://gxt.jiangsu.gov.cn/col/col7394/index.html",
+      "https://gxt.jiangsu.gov.cn/col/col7395/index.html",
+      "https://gxt.jiangsu.gov.cn/col/col6278/index.html"
+    ]
+  },
+  {
+    "id": "js_fgw",
+    "name": "江苏省发展改革委",
+    "level": "江苏",
+    "base_url": "https://fzggw.jiangsu.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://fzggw.jiangsu.gov.cn/"
+    ]
+  },
+  {
+    "id": "js_czt",
+    "name": "江苏省财政厅",
+    "level": "江苏",
+    "base_url": "https://czt.jiangsu.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://czt.jiangsu.gov.cn/"
+    ]
+  },
+  {
+    "id": "sz_kjj",
+    "name": "苏州市科学技术局",
+    "level": "苏州",
+    "base_url": "https://kjj.suzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://kjj.suzhou.gov.cn/",
+      "https://kjj.suzhou.gov.cn/szkjj/tzgg/list.shtml",
+      "https://kjj.suzhou.gov.cn/szkjj/zwgk/zcfg/list.shtml"
+    ]
+  },
+  {
+    "id": "sz_gxj",
+    "name": "苏州市工业和信息化局",
+    "level": "苏州",
+    "base_url": "https://gxj.suzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://gxj.suzhou.gov.cn/",
+      "https://gxj.suzhou.gov.cn/szeic/tzgg/list.shtml",
+      "https://gxj.suzhou.gov.cn/szeic/dzxxcy/list.shtml",
+      "https://gxj.suzhou.gov.cn/szeic/ggl/common_list.shtml"
+    ]
+  },
+  {
+    "id": "sz_fgw",
+    "name": "苏州市发展改革委",
+    "level": "苏州",
+    "base_url": "https://fg.suzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://fg.suzhou.gov.cn/",
+      "https://fg.suzhou.gov.cn/szfgw/ggl/nav_list.shtml"
+    ]
+  },
+  {
+    "id": "sz_czj",
+    "name": "苏州市财政局",
+    "level": "苏州",
+    "base_url": "https://czju.suzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://czju.suzhou.gov.cn/",
+      "https://czju.suzhou.gov.cn/czj/zcjd/list.shtml",
+      "https://czju.suzhou.gov.cn/czj/bsgg/list.shtml"
+    ]
+  },
+  {
+    "id": "wz_gov",
+    "name": "苏州市吴中区人民政府",
+    "level": "吴中区",
+    "base_url": "https://www.szwz.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.szwz.gov.cn/",
+      "https://www.szwz.gov.cn/szwz/tzgg/list.shtml",
+      "https://www.szwz.gov.cn/szwz/zwgk/list.shtml"
+    ]
+  },
+  {
+    "id": "hn_kjt",
+    "name": "河南省科学技术厅",
+    "level": "河南",
+    "base_url": "https://kjt.henan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://kjt.henan.gov.cn/",
+      "https://kjt.henan.gov.cn/zwgk/tzgg/",
+      "https://kjt.henan.gov.cn/zwgk/zcwj/"
+    ]
+  },
+  {
+    "id": "hn_gxt",
+    "name": "河南省工业和信息化厅",
+    "level": "河南",
+    "base_url": "https://gxt.henan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://gxt.henan.gov.cn/",
+      "https://gxt.henan.gov.cn/zwgk/tzgg/",
+      "https://gxt.henan.gov.cn/zwgk/zcwj/"
+    ]
+  },
+  {
+    "id": "hn_fgw",
+    "name": "河南省发展改革委",
+    "level": "河南",
+    "base_url": "https://fgw.henan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://fgw.henan.gov.cn/",
+      "https://fgw.henan.gov.cn/zwgk/tzgg/",
+      "https://fgw.henan.gov.cn/zwgk/zcfg/"
+    ]
+  },
+  {
+    "id": "hn_czt",
+    "name": "河南省财政厅",
+    "level": "河南",
+    "base_url": "https://czt.henan.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://czt.henan.gov.cn/",
+      "https://czt.henan.gov.cn/zwgk/tzgg/",
+      "https://czt.henan.gov.cn/zwgk/zcwj/"
+    ]
+  },
+  {
+    "id": "zz_kjj",
+    "name": "郑州市科学技术局",
+    "level": "郑州",
+    "base_url": "https://zzkj.zhengzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://zzkj.zhengzhou.gov.cn/",
+      "https://zzkj.zhengzhou.gov.cn/tzgg/index.jhtml"
+    ]
+  },
+  {
+    "id": "zz_gxj",
+    "name": "郑州市工业和信息化局",
+    "level": "郑州",
+    "base_url": "https://gxj.zhengzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://gxj.zhengzhou.gov.cn/",
+      "https://gxj.zhengzhou.gov.cn/tzgg.jhtml",
+      "https://gxj.zhengzhou.gov.cn/zcwj.jhtml"
+    ]
+  },
+  {
+    "id": "zz_fgw",
+    "name": "郑州市发展改革委",
+    "level": "郑州",
+    "base_url": "https://fgw.zhengzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://fgw.zhengzhou.gov.cn/",
+      "https://fgw.zhengzhou.gov.cn/tzgg.jhtml",
+      "https://fgw.zhengzhou.gov.cn/zwgk.jhtml"
+    ]
+  },
+  {
+    "id": "zz_czj",
+    "name": "郑州市财政局",
+    "level": "郑州",
+    "base_url": "https://zzcz.zhengzhou.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://zzcz.zhengzhou.gov.cn/",
+      "https://zzcz.zhengzhou.gov.cn/tzgg/index.jhtml",
+      "https://zzcz.zhengzhou.gov.cn/zcjd/index.jhtml"
+    ]
+  },
+  {
+    "id": "sx_kjt",
+    "name": "陕西省科学技术厅",
+    "level": "陕西",
+    "base_url": "https://kjt.shaanxi.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://kjt.shaanxi.gov.cn/",
+      "https://kjt.shaanxi.gov.cn/kjdt/tzgg/",
+      "https://kjt.shaanxi.gov.cn/zwgk/zcwj/"
+    ]
+  },
+  {
+    "id": "sx_gxt",
+    "name": "陕西省工业和信息化厅",
+    "level": "陕西",
+    "base_url": "https://gxt.shaanxi.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://gxt.shaanxi.gov.cn/",
+      "https://gxt.shaanxi.gov.cn/xw/tzgg/",
+      "https://gxt.shaanxi.gov.cn/zcwj/"
+    ]
+  },
+  {
+    "id": "sx_fgw",
+    "name": "陕西省发展改革委",
+    "level": "陕西",
+    "base_url": "https://sndrc.shaanxi.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://sndrc.shaanxi.gov.cn/",
+      "https://sndrc.shaanxi.gov.cn/sy/tzgg/",
+      "https://sndrc.shaanxi.gov.cn/sy/zcwj/"
+    ]
+  },
+  {
+    "id": "sx_czt",
+    "name": "陕西省财政厅",
+    "level": "陕西",
+    "base_url": "https://czt.shaanxi.gov.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://czt.shaanxi.gov.cn/",
+      "https://czt.shaanxi.gov.cn/sy/bmdt/czsp/",
+      "https://czt.shaanxi.gov.cn/sy/zwgk/zcwj/"
+    ]
+  },
+  {
+    "id": "pjlab",
+    "name": "浦江实验室",
+    "level": "实验室",
+    "base_url": "https://www.pjlab.org.cn",
+    "allow_subdomains": true,
+    "enabled": false,
+    "seed_urls": [
+      "https://www.pjlab.org.cn/",
+      "https://www.pjlab.org.cn/news/"
+    ]
+  },
+  {
+    "id": "sh_ai_lab",
+    "name": "国家级人工智能实验室（上海人工智能实验室）",
+    "level": "实验室",
+    "base_url": "https://www.shlab.org.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.shlab.org.cn/",
+      "https://www.shlab.org.cn/news/"
+    ]
+  },
+  {
+    "id": "caai",
+    "name": "中国人工智能学会",
+    "level": "学会",
+    "base_url": "https://www.caai.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.caai.cn/",
+      "https://www.caai.cn/index.php?s=/home/article/lists/category/6.html",
+      "https://www.caai.cn/index.php?s=/home/article/lists/category/47.html"
+    ]
+  },
+  {
+    "id": "cie",
+    "name": "中国电子学会",
+    "level": "学会",
+    "base_url": "https://www.cie.org.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.cie.org.cn/",
+      "https://www.cie.org.cn/list_43/",
+      "https://www.cie.org.cn/list_42/"
+    ]
+  },
+  {
+    "id": "ccf",
+    "name": "中国计算机学会",
+    "level": "学会",
+    "base_url": "https://www.ccf.org.cn",
+    "enabled": false,
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.ccf.org.cn/",
+      "https://www.ccf.org.cn/Media_list/",
+      "https://www.ccf.org.cn/Focus/",
+      "https://www.ccf.org.cn/ACM_News/",
+      "https://www.ccf.org.cn/Awards/"
+    ]
+  },
+  {
+    "id": "sdie",
+    "name": "山东电子学会",
+    "level": "省级学会",
+    "base_url": "https://www.sdie.org.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.sdie.org.cn/",
+      "https://www.sdie.org.cn/gonggao/",
+      "https://www.sdie.org.cn/news/"
+    ]
+  },
+  {
+    "id": "sdaai",
+    "name": "山东省人工智能学会",
+    "level": "省级学会",
+    "base_url": "https://www.sdaai.org.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.sdaai.org.cn/",
+      "https://www.sdaai.org.cn/tzgg",
+      "https://www.sdaai.org.cn/zcwj",
+      "https://www.sdaai.org.cn/xhdt",
+      "https://www.sdaai.org.cn/ttbz"
+    ]
+  },
+  {
+    "id": "sdcf",
+    "name": "山东省计算机学会",
+    "level": "省级学会",
+    "base_url": "https://www.sd-cf.com.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.sd-cf.com.cn/",
+      "https://www.sd-cf.com.cn/node/77.jspx",
+      "https://www.sd-cf.com.cn/node/76_31.jspx",
+      "https://www.sd-cf.com.cn/node/103.jspx"
+    ]
+  },
+  {
+    "id": "sdioc",
+    "name": "山东通信学会",
+    "level": "省级学会",
+    "base_url": "https://www.sdioc.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.sdioc.cn/"
+    ]
+  },
+  {
+    "id": "cic",
+    "name": "中国通信学会",
+    "level": "学会",
+    "base_url": "https://www.china-cic.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.china-cic.cn/",
+      "https://www.china-cic.cn/Detail/24/24795",
+      "https://www.china-cic.cn/Detail/20/22353"
+    ]
+  },
+  {
+    "id": "bast",
+    "name": "北京市科学技术协会",
+    "level": "省级学会",
+    "base_url": "https://www.bast.net.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.bast.net.cn/",
+      "https://www.bast.net.cn/art/"
+    ]
+  },
+  {
+    "id": "jskx",
+    "name": "江苏省科学技术协会",
+    "level": "省级学会",
+    "base_url": "https://www.jskx.org.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.jskx.org.cn/",
+      "https://www.jskx.org.cn/tzgg/"
+    ]
+  },
+  {
+    "id": "hast",
+    "name": "河南省科学技术协会",
+    "level": "省级学会",
+    "base_url": "https://www.hast.net.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.hast.net.cn/",
+      "https://www.hast.net.cn/xwzx/tzgg/"
+    ]
+  },
+  {
+    "id": "snast",
+    "name": "陕西省科学技术协会",
+    "level": "省级学会",
+    "base_url": "https://www.snast.org.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.snast.org.cn/",
+      "https://www.snast.org.cn/tzgg/"
+    ]
+  },
+  {
+    "id": "sdast",
+    "name": "山东省科学技术协会",
+    "level": "省级学会",
+    "base_url": "https://www.sdast.org.cn",
+    "allow_subdomains": true,
+    "seed_urls": [
+      "https://www.sdast.org.cn/",
+      "https://www.sdast.org.cn/xwzx/tzgg/"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "Dell": ["Dell", "Dell Inc.", "Dell Technologies"],
+  "HPE": ["HP", "Hewlett-Packard", "HP Inc.", "惠普"],
+  "Supermicro": ["Super Micro Computer, Inc.", "Supermicro"],
+  "Microsoft": ["Microsoft", "Microsoft Corp.", "微软"],
+  "Intel": ["Intel", "Intel Corporation"],
+  "AMD": ["AMD", "Advanced Micro Devices"],
+  "H3C": ["H3C", "New H3C", "新华三"],
+  "xFusion": ["xFusion", "超聚变"],
+  "Dawning": ["Sugon", "Dawning", "曙光"]
+}

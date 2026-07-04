@@ -1,0 +1,751 @@
+{
+  "kw.beijing.gov.cn": {
+    "extra_seed_urls": [
+      "https://kw.beijing.gov.cn/zwgk/tzgg/",
+      "https://kw.beijing.gov.cn/zwgk/",
+      "https://kw.beijing.gov.cn/"
+    ],
+    "list_link_selectors": [
+      "a[href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".article",
+      ".content"
+    ],
+    "playwright_wait_for": "a[href*='t20']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "北京市科委正文结构以 TRS 编辑器为主。"
+  },
+  "www.most.gov.cn": {
+    "extra_seed_urls": [
+      "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/",
+      "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/"
+    ],
+    "list_link_selectors": [
+      "a[href*='/fdzdgknr/fgzc/gfxwj/'][href*='/20']",
+      "a[href*='/fdzdgknr/fgzc/'][href*='/20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='/fdzdgknr/fgzc/gfxwj/'][href*='/20']",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "ç§‘æŠ€éƒ¨æ—§ mostinfo è·¯å¾„å·²å¤±æ•ˆï¼Œæ”¹ä¸º xxgk/fdzdgknr/fgzc æ”¿ç­–å…¬å¼€å…¥å£ã€‚"
+  },
+  "www.ndrc.gov.cn": {
+    "extra_seed_urls": [],
+    "list_link_selectors": [
+      "a[href*='/xwdt/tzgg/20']",
+      "a[href*='/xxgk/zcfb/tz/20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='/xwdt/tzgg/20']",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "å›½å®¶å‘æ”¹å§”é€šçŸ¥å…¬å‘Šæ­£æ–‡ URL å¸¸ä¸º /202606/t2026... æ ·å¼ï¼Œåˆ—è¡¨é¡µå€™é€‰åº”ç›´æŽ¥é”šå®šå…·ä½“æ–‡ç« é“¾æŽ¥ã€‚"
+  },
+  "www.mof.gov.cn": {
+    "extra_seed_urls": [
+      "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/"
+    ],
+    "list_link_selectors": [
+      "div.xwfb_listerji a[href*='t20']",
+      "a[href*='mof.gov.cn/'][href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "div.xwfb_listerji a[href*='t20']",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "è´¢æ”¿éƒ¨æ”¿ç­–å‘å¸ƒåˆ—è¡¨ä¸­çš„æ­£æ–‡é“¾æŽ¥å¸¸åˆ†å‘åˆ°å¸å±€å­åŸŸåï¼Œéœ€ç›´æŽ¥ä»Žåˆ—è¡¨å®¹å™¨æŠ½å– t20 æ ·å¼å…¨é“¾æŽ¥ã€‚"
+  },
+  "www.nosta.gov.cn": {
+    "extra_seed_urls": [
+      "https://www.nosta.gov.cn/pc/zh/yclm/tzgg/page_1.shtml"
+    ],
+    "list_link_selectors": [
+      "a[href*='/pc/zh/yclm/tzgg/'][href$='.shtml']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content"
+    ],
+    "playwright_wait_for": "a[href*='/pc/zh/yclm/tzgg/'][href$='.shtml']",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "å›½å®¶ç§‘æŠ€å¥–åŠ±å·¥ä½œåŠžå…¬å®¤é€šçŸ¥å…¬å‘Šå…¥å£é¦–å±ä¸º meta refreshï¼Œç›´æŽ¥è¡¥ page_1.shtml ä½œä¸ºåˆ—è¡¨ seedã€‚"
+  },
+  "fgw.beijing.gov.cn": {
+    "extra_seed_urls": [
+      "https://fgw.beijing.gov.cn/",
+      "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/index_72.htm"
+    ],
+    "list_link_selectors": [
+      "a[href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='t20']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "åŒ—äº¬å‘æ”¹å§”åˆ—è¡¨é¡µå¸¸è¢« JS challenge æ‹¦æˆªï¼Œä¼˜å…ˆç­‰å¾…æ”¿ç­–å…¬æ–‡é“¾æŽ¥æ¸²æŸ“åŽå†æŠ½å–ã€‚"
+  },
+  "jxj.beijing.gov.cn": {
+    "extra_seed_urls": [
+      "https://jxj.beijing.gov.cn/jxdt/tzgg/",
+      "https://jxj.beijing.gov.cn/zwgk/2024zcwj/"
+    ],
+    "list_link_selectors": [
+      "a[href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='t20']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "åŒ—äº¬å¸‚ç»ä¿¡å±€ä¼˜å…ˆä»Žæ”¿ç­–æ–‡ä»¶/é€šçŸ¥å…¬å‘Šæ æŠ½å–å…·ä½“æ–‡ç« é“¾æŽ¥ã€‚"
+  },
+  "rsj.beijing.gov.cn": {
+    "extra_seed_urls": [
+      "https://rsj.beijing.gov.cn/",
+      "https://rsj.beijing.gov.cn/xxgk/tzgg/"
+    ],
+    "list_link_selectors": [
+      "a[href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='t20']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "åŒ—äº¬äººç¤¾å±€ä¼˜å…ˆä»Žæ”¿ç­–æ–‡ä»¶æ æŠ½å–å…·ä½“æ–‡ç« é“¾æŽ¥ã€‚"
+  },
+  "www.beijing.gov.cn": {
+    "extra_seed_urls": [
+      "https://www.beijing.gov.cn/zhengce/zhengcefagui/"
+    ],
+    "list_link_selectors": [
+      "a[href*='/zhengce/zhengcefagui/20']",
+      "a[href*='/zhengce/'][href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='/zhengce/zhengcefagui/20']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "åŒ—äº¬æ”¿åŠ¡ä¸“é¢˜é¡µä¼˜å…ˆé”å®šæ”¿ç­–æ³•è§„æ­£æ–‡é“¾æŽ¥ã€‚"
+  },
+  "czj.beijing.gov.cn": {
+    "extra_seed_urls": [
+      "https://czj.beijing.gov.cn/",
+      "https://czj.beijing.gov.cn/zwxx/2024zcwj/"
+    ],
+    "list_link_selectors": [
+      "a[href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='t20']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "åŒ—äº¬è´¢æ”¿å±€ä¼˜å…ˆä»Žæ”¿ç­–æ–‡ä»¶æ æŠ½å–å…·ä½“æ–‡ç« é“¾æŽ¥ã€‚"
+  },
+  "www.zgcsc.gov.cn": {
+    "extra_seed_urls": [
+      "https://www.zgcsc.gov.cn/",
+      "https://www.zgcsc.gov.cn/zgcsc/zwgk/",
+      "https://www.zgcsc.gov.cn/zgcsc/zwgk/tzgg/",
+      "https://www.zgcsc.gov.cn/zgcsc/zwgk/zcjd/"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article-content"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "min_delay_sec": 1.5,
+    "notes": "中关村科学城入口长期存在 502/SSL EOF，日常启用备用 seed、节流和 Playwright 优先。"
+  },
+  "www.pjlab.org.cn": {
+    "extra_seed_urls": [
+      "https://www.pjlab.org.cn/",
+      "https://www.pjlab.org.cn/news/",
+      "https://www.pjlab.org.cn/news/notice/"
+    ],
+    "title_selectors": [
+      "h1",
+      ".news-title",
+      ".article-title",
+      ".title"
+    ],
+    "article_selectors": [
+      ".news-content",
+      ".content",
+      "article",
+      ".article-content"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "min_delay_sec": 1.5,
+    "notes": "浦江实验室入口长期存在 502/SSL EOF，日常启用备用 seed、节流和 Playwright 优先。"
+  },
+  "www.shlab.org.cn": {
+    "extra_seed_urls": [
+      "https://www.shlab.org.cn/news/",
+      "https://www.shlab.org.cn/news/notice/"
+    ],
+    "title_selectors": [
+      "h1",
+      ".news-title",
+      ".article-title",
+      ".title"
+    ],
+    "article_selectors": [
+      ".news-content",
+      ".content",
+      "article"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "min_delay_sec": 1.0,
+    "notes": "人工智能实验室站点优先首屏渲染。"
+  },
+  "kjj.suzhou.gov.cn": {
+    "extra_seed_urls": [
+      "https://kjj.suzhou.gov.cn/szkjj/tzgg/list.shtml",
+      "https://kjj.suzhou.gov.cn/szkjj/zwgk/zcfg/list.shtml"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "苏州市科技局列表页和政策页结构固定。"
+  },
+  "fg.suzhou.gov.cn": {
+    "extra_seed_urls": [
+      "https://fg.suzhou.gov.cn/",
+      "https://fg.suzhou.gov.cn/szfgw/ggl/nav_list.shtml"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "min_delay_sec": 1.5,
+    "notes": "苏州发改委入口长期存在 502/SSL EOF，按 requests/HTTP/SSL/API 等常规链路先试，Playwright 作为最终兜底。"
+  },
+  "czju.suzhou.gov.cn": {
+    "extra_seed_urls": [
+      "https://czju.suzhou.gov.cn/",
+      "https://czju.suzhou.gov.cn/czj/zcjd/list.shtml",
+      "https://czju.suzhou.gov.cn/czj/bsgg/list.shtml"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "min_delay_sec": 1.5,
+    "notes": "苏州财政局入口长期存在 502/SSL EOF，按 requests/HTTP/SSL/API 等常规链路先试，Playwright 作为最终兜底。"
+  },
+  "zzkj.zhengzhou.gov.cn": {
+    "extra_seed_urls": [
+      "https://zzkj.zhengzhou.gov.cn/",
+      "https://zzkj.zhengzhou.gov.cn/tzgg/index.jhtml"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "min_delay_sec": 1.5,
+    "notes": "郑州科技局入口长期存在 502/SSL EOF，按 requests/HTTP/SSL/API 等常规链路先试，Playwright 作为最终兜底。"
+  },
+  "www.china-cic.cn": {
+    "extra_seed_urls": [
+      "https://www.china-cic.cn/list/64/13",
+      "https://www.china-cic.cn/list/184/23",
+      "https://www.china-cic.cn/list/226/13"
+    ],
+    "title_selectors": [
+      "h1",
+      ".newcon",
+      ".list"
+    ],
+    "article_selectors": [
+      ".newcon",
+      ".con",
+      ".list"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "中国通信学会正文容器为 .newcon/.con；无内容详情页通常显示“没有找到相关内容”。"
+  },
+  "www.bast.net.cn": {
+    "extra_seed_urls": [
+      "https://www.bast.net.cn/sy/kxdt/",
+      "https://www.bast.net.cn/sy/zfcg/"
+    ],
+    "title_selectors": [
+      "h1",
+      ".leftarc",
+      "#barrierfree_container"
+    ],
+    "article_selectors": [
+      ".arccont",
+      ".leftarc",
+      "#barrierfree_container",
+      ".box.clearfix"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "北京市科协正文容器主要在 .arccont/.leftarc；旧链接失效时常返回 404 页面。"
+  },
+  "kxjst.jiangsu.gov.cn": {
+    "extra_seed_urls": [
+      "https://kxjst.jiangsu.gov.cn/col/col82568/index.html",
+      "https://kxjst.jiangsu.gov.cn/col/col82569/index.html",
+      "https://kxjst.jiangsu.gov.cn/col/col82543/index.html"
+    ],
+    "list_link_selectors": [
+      "a[href*='/art/20'][href$='.html']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='/art/20'][href$='.html']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "江苏省科技厅标题优先取正文 H1，避免栏目页或服务入口标题污染。"
+  },
+  "fzggw.jiangsu.gov.cn": {
+    "extra_seed_urls": [],
+    "list_link_selectors": [
+      "a[href*='art_']",
+      "a[href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='art_']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "江苏省发改委标题优先取正文 H1，避免栏目页或服务入口标题污染。"
+  },
+  "gxt.jiangsu.gov.cn": {
+    "extra_seed_urls": [
+      "https://szgx.gxt.jiangsu.gov.cn/esp/"
+    ],
+    "list_link_selectors": [
+      "a[href*='art_']",
+      "a[href*='downfile.jsp']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='art_']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "æ±Ÿè‹çœå·¥ä¿¡åŽ…æ—§æ ç›®é¡µå¯èƒ½è·³è½¬æ•°å­—å¹³å°ï¼Œå…ˆè¡¥å……å½“å‰å…¥å£ä¸Žæ–‡ä»¶/æ­£æ–‡é“¾æŽ¥é€‰æ‹©å™¨ã€‚"
+  },
+  "czt.jiangsu.gov.cn": {
+    "extra_seed_urls": [],
+    "list_link_selectors": [
+      "a[href*='art_']",
+      "a[href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='art_']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "æ±Ÿè‹çœè´¢æ”¿åŽ…ä¼˜å…ˆç­‰å¾…å…·ä½“æ–‡ç« é“¾æŽ¥æ¸²æŸ“åŽå†æŠ½å–ã€‚"
+  },
+  "fgw.henan.gov.cn": {
+    "extra_seed_urls": [],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "河南省发改委标题优先取正文 H1，服务入口和项目门户应在更早阶段过滤。"
+  },
+  "jndpc.jinan.gov.cn": {
+    "extra_seed_urls": [
+      "https://jndpc.jinan.gov.cn/col/col2191/index.html"
+    ],
+    "list_link_selectors": [
+      "div#信息列表 a[href*='/art/']",
+      "div.page-content a[href*='/art/']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "div#信息列表 a[href*='/art/']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "æµŽå—å¸‚å‘æ”¹å§”é€šçŸ¥å…¬å‘Šåˆ—è¡¨éœ€è¦å‰ç«¯æ¸²æŸ“åŽæ‰èƒ½å¾—åˆ°æ–‡ç« é“¾æŽ¥ã€‚"
+  },
+  "jnsti.jinan.gov.cn": {
+    "extra_seed_urls": [],
+    "list_link_selectors": [
+      "div#当前栏目list a[href*='/art/']",
+      "div#信息列表 a[href*='/art/']",
+      "ul.column-list a[href*='/art/']",
+      "a[href*='/art/']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='/art/']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "济南市科技局公告、公示、政策法规栏目需要前端渲染后再抽取 art 正文链接。"
+  },
+  "jnjxw.jinan.gov.cn": {
+    "extra_seed_urls": [],
+    "list_link_selectors": [
+      "div#当前栏目list a[href*='/art/']",
+      "div#信息列表 a[href*='/art/']",
+      "ul.column-list a[href*='/art/']",
+      "a[href*='/art/']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='/art/']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "济南市工信局通知公告和政策文件栏目缩 seed 后仍需前端渲染才能稳定拿到 art 正文链接。"
+  },
+  "innovation.jinan.gov.cn": {
+    "extra_seed_urls": [
+      "https://innovation.jinan.gov.cn/col/col17708/index.html"
+    ],
+    "list_link_selectors": [
+      "div#当前栏目list a[href*='/art/']",
+      "ul.column-list a[href*='/art/']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "div#当前栏目list a[href*='/art/']",
+    "prefer_playwright": true,
+    "url_variants": [],
+    "notes": "æµŽå—é«˜æ–°åŒºé€šçŸ¥å…¬å‘Šåˆ—è¡¨éœ€è¦å‰ç«¯æ¸²æŸ“åŽæ‰èƒ½å¾—åˆ°æ–‡ç« é“¾æŽ¥ã€‚"
+  },
+  "kjt.shaanxi.gov.cn": {
+    "extra_seed_urls": [
+      "https://kjt.shaanxi.gov.cn/gk/fdzdgknr/zcwj/",
+      "https://kjt.shaanxi.gov.cn/gk/fdzdgknr/zcwj/gfxwj/"
+    ],
+    "list_link_selectors": [
+      "a[href*='/gk/fdzdgknr/zcwj/'][href*='t20']",
+      "a[href*='/gk/fdzdgknr/zcwj/gfxwj/'][href*='t20']"
+    ],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "a[href*='/gk/fdzdgknr/zcwj/'][href*='t20']",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "é™•è¥¿çœç§‘æŠ€åŽ…æ”¿ç­–æ–‡ä»¶å·²åˆ‡æ¢åˆ° gk/fdzdgknr/zcwj å…¥å£ã€‚"
+  },
+  "sndrc.shaanxi.gov.cn": {
+    "extra_seed_urls": [],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "陕西省发改委标题优先取正文 H1，栏目页 URL 需在候选阶段过滤。"
+  },
+  "gxt.shandong.gov.cn": {
+    "extra_seed_urls": [],
+    "title_selectors": [
+      "h1",
+      ".article-title",
+      ".bt",
+      "#title"
+    ],
+    "article_selectors": [
+      ".TRS_Editor",
+      ".content",
+      ".article",
+      ".article-content",
+      ".detail-content",
+      ".news-content"
+    ],
+    "playwright_wait_for": "body",
+    "prefer_playwright": false,
+    "url_variants": [],
+    "notes": "山东省工信厅标题优先取正文 H1，服务门户类 URL 需在候选阶段过滤。"
+  }
+}

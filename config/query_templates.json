@@ -1,0 +1,22 @@
+{
+  "专利": {
+    "engine": "google_patents",
+    "query": "{company} server OR storage OR chip OR AI OR liquid cooling",
+    "channel": "Playwright+GooglePatents"
+  },
+  "标准": {
+    "engine": "bing",
+    "query": "site:std.samr.gov.cn OR site:openstd.samr.gov.cn {company} 标准 服务器 OR 存储 OR 芯片 OR AI",
+    "channel": "Playwright+BingStandards"
+  },
+  "论文": {
+    "engine": "bing",
+    "query": "site:webofscience.com OR site:ei.compendex.com OR site:cnki.net OR site:ieeexplore.ieee.org {company} 论文 服务器 OR 存储 OR 芯片 OR AI",
+    "channel": "Playwright+BingPapers"
+  },
+  "技术实时资讯": {
+    "engine": "bing",
+    "query": "site:sina.com.cn OR site:toutiao.com OR site:36kr.com OR site:ithome.com {company} 服务器 OR 存储 OR 芯片 OR AI",
+    "channel": "Playwright+BingTechNews"
+  }
+}
